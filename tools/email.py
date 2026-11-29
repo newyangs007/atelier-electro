@@ -17,6 +17,9 @@ ap.add_argument('--interests', default='')
 a = ap.parse_args()
 
 j = json.load(open(a.issue, encoding="utf-8"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import newsdedup as _ND
+_ND.dedup(j)  # 같은 소식을 다룬 중복 뉴스는 한 건만
 ed = j["edition"]
 strip = lambda s: re.sub("<[^>]+>", "", s)
 e = html.escape

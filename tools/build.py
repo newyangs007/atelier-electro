@@ -39,6 +39,11 @@ if _dropped:
 # 지난 호(아카이브·호별 정적 페이지)에도 같은 규칙: 검증 실패 링크 제품은 빼고 싣는다
 for _j in FULL.values():
     _j['picks'] = [_p for _p in _j.get('picks', []) if _p.get('cp') and _CPC.usable(_p['cp'], _BADCP)]
+import newsdedup as _ND
+for _j in list(FULL.values()) + [latest] + ([prev] if prev else []):
+    _nd = _ND.dedup(_j)  # 같은 소식을 다룬 중복 뉴스는 한 건만(가장 최신·중요 표시된 기사)
+    if _nd and _j is latest:
+        print('newsdedup: removed', len(_nd), 'duplicate news')
 for _j in list(FULL.values()) + [latest] + ([prev] if prev else []):
     for _sid in [k for k, v in (_j.get('sources') or {}).items() if 'link.coupang.com/a/' in (v.get('u') or '') and not _CPC.usable(v['u'], _BADCP)]:
         del _j['sources'][_sid]
