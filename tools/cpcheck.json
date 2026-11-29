@@ -1,4 +1,418 @@
 {
  "_note": "쿠팡 파트너스 링크 검증 기록. 키 = cp 단축 링크. ok=false 인 링크의 제품은 빌드에서 자동 제외됩니다. 검증 방법은 tools/CPCHECK.md 참고.",
- "links": {}
+ "links": {
+  "https://link.coupang.com/a/iSaeMc3VRY": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p1",
+   "title": "신일 에코 팬 큐브 히터 SEH-H800V",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSan18nmua": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p2",
+   "title": "조지루시 STAN 가습기 EE-FAH50K",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSaopysjIq": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p3",
+   "title": "프리옴 9L 에어프라이어",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSaoM0sCaG": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p4",
+   "title": "블라우풍트 에어이지 프로 BLP-HD7300",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSapah8tIO": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p5",
+   "title": "닌자 크리스피 FN100KR",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSapxPkgtV": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p6",
+   "title": "풀무원 스팀쿡 마스터 듀얼스팀 AV20F11",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSapVsRe20": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p7",
+   "title": "미닉스 더 플렌더 mini MNFD-300G",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSaqjnWZHg": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p8",
+   "title": "모바 P70 Pro Ultra 로봇청소기",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSasl2iXPo": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p9",
+   "title": "Toffy 오토 스프 블렌더 세라믹 코트 K-AS2",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSasITt7kW": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p10",
+   "title": "Shark PowerPro Flex Reveal Plus 무선청소기",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSas6fGHGS": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p11",
+   "title": "Ninja PREPi 프렙+보관 시스템",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSardo1y32": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p12",
+   "title": "아이닉 4세대 올스텐 에어프라이어 iSA6L",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSarAIh9aK": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p13",
+   "title": "삼성 비스포크 AI 스팀 울트라 VR90F01AAG",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSarYyhYK4": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p14",
+   "title": "다이슨 스팟앤스크럽 AI 로봇청소기",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSkYShdLu8": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p15",
+   "title": "플라우드 노트 프로 AI 녹음기",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSkZhRO5Gm": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p16",
+   "title": "플라우드 노트핀 S AI 녹음기",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSkZHt69mK": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p17",
+   "title": "메타 레이밴 웨이페어러 3세대 RW4011",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSkZ7lBa9c": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p19",
+   "title": "앤커 사운드코어 워크 AI 녹음기 D3200",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSk0wZmrJY": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p20",
+   "title": "이븐리얼리티스 G2 AI 글래스 A타입",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSoubGz696": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p21",
+   "title": "LG 디오스 AI 오브제컬렉션 김치톡톡 Z490MEEF11",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSovLhz89c": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p22",
+   "title": "LG 디오스 AI 오브제컬렉션 냉장고 T876MEE1H1",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSow2idsZ2": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p23",
+   "title": "삼성 비스포크 AI 콤보 세탁건조기 WD80H25BHW",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iSoyduaDts": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p24",
+   "title": "로보락 S10 MaxV Ultra Steam 로봇청소기",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtJit8tLU": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "t4",
+   "title": "LG 올레드 evo AI OLED48C6KNA 48인치",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtJKObftA": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "t2",
+   "title": "삼성 스마트TV KU43F6050FFXKR 43인치",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtKdoqszQ": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "tv7",
+   "title": "삼성 OLED TV KQ65SF8EAEXKR 65인치",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtegSgLeK": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "tv8",
+   "title": "삼성 OLED TV KQ48SH85AEXKR 48인치",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWteJA5bC8": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "tv9",
+   "title": "LG 울트라HD TV 43UA7500ENA 43인치",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtKFpDw96": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "tv10",
+   "title": "삼성 QLED TV KQ85QF6AAFXKR 85인치",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtjvu3uuW": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "i07",
+   "title": "삼성 갤럭시 S26 256GB 자급제 SM-S942N",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtjXxahCm": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "i08",
+   "title": "애플 아이폰 17 256GB 자급제",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtlzy32zY": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "n02",
+   "title": "애플 아이폰 Duo 256GB 자급제",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtkpVT5sy": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "n01",
+   "title": "삼성 갤럭시 Z 폴드8 256GB 자급제 SM-F971N",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtoa27svA": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "gw8",
+   "title": "삼성 갤럭시워치8 40mm 블루투스 SM-L320N",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtoDpiSbc": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "i10",
+   "title": "애플워치 SE3 40mm GPS",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtp8HdDCm": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "i11",
+   "title": "가민 포러너 265 블랙",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtqA1cOCy": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "ring1",
+   "title": "오우라 링4 (Oura Ring 4) 블랙",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtrSRwAIC": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "ring2",
+   "title": "삼성 갤럭시 링 티타늄 블랙 5호",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtsFFs7Fs": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "n06",
+   "title": "쿠쿠 에코웨일 건조분쇄 음식물처리기 CFD-ENL201DCGW",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWttSiDeFw": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "n07",
+   "title": "미닉스 더플렌더 Max 음식물처리기 MNFD-200G",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtukbkllQ": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "n07b",
+   "title": "미닉스 더 플렌더 PRO 음식물처리기 MNFD-120G",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtvxEl9tk": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "sc1",
+   "title": "스마트카라 스톤S 음식물처리기 2L SC-SA0201",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtvZ7avFA": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "sc2",
+   "title": "스마트카라 블레이드X 음식물처리기 5L SC-D0404-A",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtxvDiwAS": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "n08",
+   "title": "쿠쿠 IH 압력밥솥 6인용 CRP-FHXB0610FD",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtxXMZAxE": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "n09",
+   "title": "쿠첸 123 듀얼프레셔 IH 압력밥솥 6인용 CRT-VXPD0681KEGW",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWty9BRMnk": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "apr1",
+   "title": "메디큐브 에이지알 부스터 프로 블랙",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtzB7Hys8": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "apr2",
+   "title": "메디큐브 에이지알 부스터 프로 X2 핑크 ME-BPXT",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtz4zOzkG": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "n04",
+   "title": "메디큐브 에이지알 하이 포커스 샷 플러스 화이트",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtAT50F2G": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "i05",
+   "title": "삼성 갤럭시탭 S11 128GB Wi-Fi (보호필름 패키지)",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtBGR1BMy": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "i12",
+   "title": "APPLE 에어팟 프로3",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtB9g20KO": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "i13",
+   "title": "삼성 갤럭시 버즈3 프로 SM-R630N",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtDPou7e8": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "i06",
+   "title": "APPLE 2025 iPad A16 11세대 128GB",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtEhEeEBE": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "i15",
+   "title": "SONY WH-1000XM6",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtEJQcvAW": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "i16",
+   "title": "SONY WH-1000XM5",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtF4OuQrA": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "r1",
+   "title": "드리미 L40s Pro Ultra 로봇청소기",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtGxcU4Cj": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "r2",
+   "title": "앤커 유피 C28 옴니 로봇청소기",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtG0ghuA8": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "r3",
+   "title": "로보락 S9 MaxV Ultra 로봇청소기",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtHrW1thk": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "r4",
+   "title": "에코백스 디봇 T90 프로 옴니 로봇청소기",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  },
+  "https://link.coupang.com/a/iWtHUtH2Lk": {
+   "ok": false,
+   "date": "2026-11-30",
+   "id": "p18",
+   "title": "Rokid AI 글래스",
+   "why": "운영자 보고(11-30): 쿠팡 파트너스 연결 안 됨 — Chrome 재검증 전까지 노출 중지"
+  }
+ }
 }

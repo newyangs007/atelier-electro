@@ -524,7 +524,7 @@ mark{background:#ffe1dc;color:inherit;border-radius:3px;padding:0 1px}
 .kmore{display:flex;justify-content:center;gap:4px;width:100%;margin-top:6px;background:none;border:1px solid #333;color:#ddd;border-radius:10px;padding:7px 8px;font-size:12.5px;cursor:pointer;min-height:36px;align-items:center}
 .kmore:hover{border-color:#777;color:#fff}
 @media(min-width:900px){.hero{padding:22px 0 24px}.hgrid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}.kfigs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.kf{padding:12px 12px 10px}.kf .v{font-size:24px}.kf .l{font-size:12.5px}.kf .ks2 a{font-size:11.5px}}
-.tps{display:grid;gap:12px}.tps-more{margin-top:12px}.tps[hidden],.tp-d[hidden],#trends[hidden]{display:none!important}
+.tps{display:grid;gap:12px}.tps-more{margin-top:12px}.tps[hidden],.tp-d[hidden],#trends[hidden],#products[hidden],.toc a[hidden]{display:none!important}
 @media(min-width:900px){.tps{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
 .tp{border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff;display:flex;flex-direction:column;gap:10px;min-width:0}
 .tp-h{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;min-width:0}
@@ -967,6 +967,7 @@ mark{background:#ffe1dc;color:inherit;border-radius:3px;padding:0 1px}
     $('hero-deck').innerHTML=String(j.cover.deck||'').split(/\n+|(?<=[.!?다])\s+(?=[가-힣A-Z0-9“"‘])/).map(function(x){return x.trim();}).filter(Boolean).slice(0,3).map(function(x){return '<li>'+hlN(x)+'</li>';}).join('');renderKPI(j);renderInsights(j);
     freg='all';renderFigs();renderKFigs(j);
     renderPicks(j);
+    var HP=!!j.picks.length;$('products').hidden=!HP;['#picks','#products'].forEach(function(h){var a=document.querySelector('#toc a[href="'+h+'"]');if(a)a.hidden=!HP;});
     pickDeals(j);var DL=j.picks.filter(isDeal).sort(function(a,b){return b.dc-a.dc;});
     $('deals-sec').hidden=!DL.length;var dt=document.querySelector('#toc a[href="#deals-sec"]');if(dt)dt.hidden=!DL.length;
     $('deal-list').innerHTML=DL.map(function(p){return '<article class="dl"><span class="off">−'+esc(p.dc)+'%</span><button type="button" class="im" data-id="'+esc(p.id)+'" aria-label="'+esc(p.name)+' 상세">'+pimg(p)+'</button><div class="who">'+esc(p.brand)+'</div><div class="n">'+esc(p.name)+'</div><div class="was">'+esc(p.was||'')+'</div><div class="p">'+esc(p.price)+'</div><div class="bs" title="'+esc(p.dcb||'')+'">'+(p.dcb?'할인 기준 ⓘ':'')+'</div><div class="acts">'+cta(p)+'</div></article>';}).join('');

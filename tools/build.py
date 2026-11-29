@@ -36,6 +36,12 @@ for _p in latest['picks']:
 latest['picks'] = _picks
 if _dropped:
     print('cpcheck: excluded', len(_dropped), 'picks:', ','.join(_dropped))
+# 지난 호(아카이브·호별 정적 페이지)에도 같은 규칙: 검증 실패 링크 제품은 빼고 싣는다
+for _j in FULL.values():
+    _j['picks'] = [_p for _p in _j.get('picks', []) if _p.get('cp') and _CPC.usable(_p['cp'], _BADCP)]
+for _j in list(FULL.values()) + [latest] + ([prev] if prev else []):
+    for _sid in [k for k, v in (_j.get('sources') or {}).items() if 'link.coupang.com/a/' in (v.get('u') or '') and not _CPC.usable(v['u'], _BADCP)]:
+        del _j['sources'][_sid]
 
 
 # ---- MD 픽 롤링: 카테고리마다 1개씩 8개, 날짜마다 다른 제품, 어제 MD 픽은 되도록 제외 ----
