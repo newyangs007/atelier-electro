@@ -1,0 +1,1032 @@
+{
+ "date": "2026-12-01",
+ "slug": "ces2027",
+ "toc_ko": "CES 2027 특집",
+ "toc_en": "CES 2027",
+ "sources": {
+  "C1": {
+   "t": "CES 공식, About CES — 향후 개최일(CES 2027: 2027.1.6~9)",
+   "te": "CES official, About CES — future show dates",
+   "u": "https://www.ces.tech/about-ces/about-ces/",
+   "r": "US",
+   "tr": 1,
+   "c": "CES 공식·개최일",
+   "ce": "CES · dates"
+  },
+  "C2": {
+   "t": "CES 공식, 개최일·운영 시간(Dates and Hours)",
+   "te": "CES official, Dates and Hours",
+   "u": "https://www.ces.tech/About-CES/Dates-and-Hours.aspx",
+   "r": "US",
+   "tr": 1,
+   "c": "CES 공식·운영 시간",
+   "ce": "CES · hours"
+  },
+  "C3": {
+   "t": "CTA 보도자료, CES 혁신상 2027 수상작 발표 (2026.11.09)",
+   "te": "CTA press release, CES Innovation Awards 2027 honorees (2026.11.09)",
+   "u": "https://www.ces.tech/press-releases/cta-announces-ces-innovation-awards-2027-honorees",
+   "r": "US",
+   "tr": 1
+  },
+  "C4": {
+   "t": "CES 공식, CES 2027 기조연설 일정",
+   "te": "CES official, CES 2027 keynotes",
+   "u": "https://www.ces.tech/keynote",
+   "r": "US",
+   "tr": 1,
+   "c": "CES 공식·기조연설",
+   "ce": "CES · keynotes"
+  },
+  "C5": {
+   "t": "CTA 보도자료, 레노버 CES 2027 기조연설 스피어 개최 (2026.10.07)",
+   "te": "CTA press release, Lenovo CES 2027 keynote at Sphere (2026.10.07)",
+   "u": "https://www.ces.tech/press-releases/lenovo-takes-ces-2027-keynote-to-new-heights-with-immersive-experience-at-sphere",
+   "r": "US",
+   "tr": 1,
+   "c": "CTA·레노버 기조연설",
+   "ce": "CTA · Lenovo keynote"
+  },
+  "C6": {
+   "t": "CES 공식, CES 2027 등록 패스 가격",
+   "te": "CES official, CES 2027 registration passes",
+   "u": "https://www.ces.tech/Sessions-Events/Keynotes.aspx",
+   "r": "US",
+   "tr": 1,
+   "c": "CES 공식·입장권",
+   "ce": "CES · passes"
+  },
+  "C7": {
+   "t": "헬로디디, CES 2027 혁신상, 한국 57.7% 차지···대전 기업 10곳 수상 (2026.11.12)",
+   "te": "HelloDD, Korea takes 57.7% of CES 2027 Innovation Awards (2026.11.12)",
+   "u": "https://www.hellodd.com/news/articleView.html?idxno=113853",
+   "r": "KR"
+  },
+  "C8": {
+   "t": "K엔터테크허브, CES 2027 최고혁신상, 한국 수상 다수는 스타트업·대학 (2026.11.12)",
+   "te": "K-EnterTech Hub, Korea's CES 2027 Best of Innovation wins led by startups and universities (2026.11.12)",
+   "u": "https://www.kentertechhub.com/ces2027-preview-1-awards/",
+   "r": "KR"
+  },
+  "C9": {
+   "t": "삼성전자 뉴스룸, 삼성전자, CES 2027 혁신상 수상 (2026.11.15)",
+   "te": "Samsung Newsroom Korea, Samsung wins CES 2027 Innovation Awards (2026.11.15)",
+   "u": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-ces-2027-%ED%98%81%EC%8B%A0%EC%83%81-%EC%88%98%EC%83%81",
+   "r": "KR"
+  },
+  "C10": {
+   "t": "LG 보도자료, LG전자 투명·무선 올레드 TV 등 CES 2027 혁신상 수상 (2026.11.10)",
+   "te": "LG press release, LG Electronics wins CES 2027 Innovation Awards (2026.11.10)",
+   "u": "https://www.lg.co.kr/media/release/30766",
+   "r": "KR"
+  },
+  "C11": {
+   "t": "중앙일보, 올레드 TV부터 로봇 얼굴·배터리까지…국내 기업 CES 혁신상 잇따라 (2026.11.09)",
+   "te": "JoongAng Ilbo, Korean firms win CES innovation awards from OLED TVs to robot faces and batteries (2026.11.09)",
+   "u": "https://www.koreadaily.com/article/20261109214548252",
+   "r": "KR"
+  },
+  "C12": {
+   "t": "스마트투데이, 한국콜마, CES 뷰티테크 최고 혁신상 수상 (2026.11.10)",
+   "te": "Smart Today, Kolmar Korea wins CES Best of Innovation in beauty tech (2026.11.10)",
+   "u": "https://www.smarttoday.co.kr/ko-kr/articles/113580",
+   "r": "KR"
+  },
+  "C13": {
+   "t": "코리아타임스, 세라젬, AI 헬스케어 제품으로 CES 혁신상 9개 수상 (2026.11.10)",
+   "te": "The Korea Times, Ceragem earns 9 CES Innovation Awards for AI-powered health care products (2026.11.10)",
+   "u": "https://www.koreatimes.co.kr/business/companies/20261110/ceragem-earns-9-ces-innovation-awards-for-ai-powered-health-care-products",
+   "r": "KR",
+   "tr": 1
+  },
+  "C14": {
+   "t": "CES 공식 수상 페이지, 그래핀스퀘어 ‘그래핀 인덕션 하이브리드 쿠커’",
+   "te": "CES official honoree page, Graphene Square Graphene Induction Hybrid Cooker",
+   "u": "https://www.ces.tech/ces-innovation-awards/2027/graphene-induction-hybrid-cooker/",
+   "r": "US",
+   "tr": 1,
+   "c": "CES 수상 페이지",
+   "ce": "CES honoree page"
+  },
+  "C15": {
+   "t": "CES 공식 수상 페이지, 오레브·한서대 ‘MYCO-LOOP’",
+   "te": "CES official honoree page, OREV/Hanseo University MYCO-LOOP",
+   "u": "https://www.ces.tech/ces-innovation-awards/2027/en-myco-loop-kitchen-appliance-growing-edible-mushrooms-from-food-scraps/",
+   "r": "US",
+   "tr": 1,
+   "c": "CES 수상 페이지",
+   "ce": "CES honoree page"
+  },
+  "C16": {
+   "t": "더퍼블릭, 韓, CES 2027 ‘혁신상’ 절반 넘게 휩쓸었다 (2026.11.23)",
+   "te": "The Public, Korea sweeps more than half of CES 2027 Innovation Awards (2026.11.23)",
+   "u": "https://www.thepublic.kr/news/articleView.html?idxno=328003",
+   "r": "KR"
+  },
+  "C17": {
+   "t": "디지털데일리, 삼성전자, CES 2027서 자체 개발 휴머노이드 첫 공개 (2026.11.29)",
+   "te": "Digital Daily, Samsung to unveil in-house humanoid at CES 2027 (2026.11.29)",
+   "u": "https://www.ddaily.co.kr/page/view/2026112913303079269",
+   "r": "KR"
+  },
+  "C18": {
+   "t": "CES 공식 수상 페이지, 세라젬 ‘AI 웰니스 홈’",
+   "te": "CES official honoree page, Ceragem AI Wellness Home",
+   "u": "https://www.ces.tech/ces-innovation-awards/2027/ceragem-ai-wellness-home/",
+   "r": "US",
+   "tr": 1,
+   "c": "CES 수상 페이지",
+   "ce": "CES honoree page"
+  },
+  "C19": {
+   "t": "KOTRA, CES 2027 통합한국관 참가기업 모집 공고(개최 기간·장소)",
+   "te": "KOTRA, CES 2027 Korea Pavilion call for exhibitors (dates and venues)",
+   "u": "https://www.kotra.or.kr/upload/2026/06/09/BM202606090000098732_0.pdf",
+   "r": "KR"
+  }
+ },
+ "ko": {
+  "kicker": "특집 · 미리 보는 CES 2027",
+  "title": "D-36, CES 2027 미리 보기 — 일정·혁신상 한눈에",
+  "lead": "세계 최대 IT·가전 전시회 CES 2027이 2027년 1월 6일(수)부터 9일(토)까지 미국 라스베이거스에서 열립니다. 주최 측 CTA가 11월 9일 1차 공개한 혁신상 수상작과 한국시간 기준 주요 일정을 정리했습니다. 출처를 누르면 원문으로 바로 갑니다.",
+  "facts": [
+   {
+    "k": "기간",
+    "v": "2027.1.6(수) ~ 1.9(토), 4일간",
+    "s": [
+     "C1"
+    ]
+   },
+   {
+    "k": "장소",
+    "v": "미국 라스베이거스 · LVCC, 베네시안 엑스포 등",
+    "s": [
+     "C19"
+    ]
+   },
+   {
+    "k": "전시 시간(현지)",
+    "v": "6일 10~18시 · 7·8일 9~18시 · 9일 9~16시",
+    "s": [
+     "C2"
+    ]
+   },
+   {
+    "k": "미디어데이",
+    "v": "1.4(월) ~ 1.5(화), 맨덜레이 베이",
+    "s": [
+     "C2"
+    ]
+   },
+   {
+    "k": "혁신상 쇼케이스",
+    "v": "베네시안 부스 #50243",
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "k": "입장권(스탠다드)",
+    "v": "11월 30일까지 149달러 → 12월 1일부터 349달러",
+    "s": [
+     "C6"
+    ]
+   }
+  ],
+  "tl_h": "한국시간으로 보는 주요 일정",
+  "tl_note": "라스베이거스(태평양 표준시)보다 한국이 17시간 빠릅니다. 기조연설 시간은 CES 공식 일정표 기준입니다.",
+  "tl_cols": [
+   "한국시간",
+   "현지시간",
+   "일정"
+  ],
+  "tl": [
+   {
+    "kst": "1.5(화)",
+    "lv": "1.4(월)",
+    "t": "미디어데이 시작 · 엠바고 제품 혁신상 추가 공개",
+    "s": [
+     "C2",
+     "C3"
+    ]
+   },
+   {
+    "kst": "1.6(수) 11:30",
+    "lv": "1.5(화) 18:30",
+    "t": "기조연설 — 웨이모 공동 CEO 테케드라 마와카나",
+    "s": [
+     "C4"
+    ]
+   },
+   {
+    "kst": "1.7(목) 01:30",
+    "lv": "1.6(수) 08:30",
+    "t": "기조연설 — 스텔란티스 CEO 안토니오 필로사",
+    "s": [
+     "C4"
+    ]
+   },
+   {
+    "kst": "1.7(목) 03:00",
+    "lv": "1.6(수) 10:00",
+    "t": "전시장 개막",
+    "s": [
+     "C2"
+    ]
+   },
+   {
+    "kst": "1.7(목) 04:00",
+    "lv": "1.6(수) 11:00",
+    "t": "기조연설 — WPP CEO 신디 로즈",
+    "s": [
+     "C4"
+    ]
+   },
+   {
+    "kst": "1.7(목) 07:00",
+    "lv": "1.6(수) 14:00",
+    "t": "기조연설 — 워너뮤직그룹 CEO 로버트 킨클",
+    "s": [
+     "C4"
+    ]
+   },
+   {
+    "kst": "1.7(목) 10:00",
+    "lv": "1.6(수) 17:00",
+    "t": "기조연설 — 레노버 양위안칭 회장, 스피어에서 ‘테크 월드 @ CES’",
+    "s": [
+     "C4",
+     "C5"
+    ]
+   },
+   {
+    "kst": "1.10(일) 09:00",
+    "lv": "1.9(토) 16:00",
+    "t": "전시 폐막",
+    "s": [
+     "C2"
+    ]
+   }
+  ],
+  "st_h": "숫자로 보는 CES 혁신상 2027",
+  "stats": [
+   {
+    "v": "약 4,000",
+    "u": "건",
+    "l": "혁신상 출품 · 전년보다 10% 늘어 역대 최다",
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "v": "392",
+    "u": "건",
+    "l": "1차 공개 수상(349개 제품)",
+    "s": [
+     "C7"
+    ]
+   },
+   {
+    "v": "57.7",
+    "u": "%",
+    "l": "한국 수상 비중(226건 · 전년 49.7%)",
+    "s": [
+     "C7"
+    ]
+   },
+   {
+    "v": "23",
+    "u": "/ 38개",
+    "l": "한국이 받은 최고혁신상(1차 발표)",
+    "s": [
+     "C8"
+    ]
+   },
+   {
+    "v": "74",
+    "u": "%↑",
+    "l": "로보틱스 부문 출품 증가율",
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "v": "55.3",
+    "u": "%",
+    "l": "AI를 활용한 수상 제품 비중(193개)",
+    "s": [
+     "C7"
+    ]
+   }
+  ],
+  "st_note": "수상 건수·비중은 글로벌 진출 컨설팅사 킴벤처러스가 CTA 1차 공개분을 집계한 값입니다. 엠바고 제품은 1월 4일 추가 공개되므로 최종 수치는 달라질 수 있습니다.",
+  "best_h": "최고혁신상(Best of Innovation) 주요 수상작",
+  "best_sub": "부문별 최고 점수 제품 · CTA 1차 발표 기준 · ‘한국’ 표시는 국내 기업",
+  "kr_tag": "한국",
+  "best": [
+   {
+    "cat": "아트테크(신설)",
+    "co": "LG전자",
+    "p": "LG 시그니처 올레드 T6",
+    "d": "투명·무선 올레드 TV. LG 올레드 TV는 5년 연속 최고혁신상",
+    "kr": 1,
+    "s": [
+     "C3",
+     "C10"
+    ]
+   },
+   {
+    "cat": "모바일 기기",
+    "co": "삼성전자",
+    "p": "갤럭시 Z 폴드8 · Z 폴드8 울트라",
+    "d": "두 모델이 나란히 최고혁신상",
+    "kr": 1,
+    "s": [
+     "C3",
+     "C9"
+    ]
+   },
+   {
+    "cat": "뷰티테크",
+    "co": "한국콜마",
+    "p": "크로마 플로우(ChromaFlow)",
+    "d": "AI 맞춤형 립 제조 시스템. 2년 연속 뷰티테크 최고혁신상",
+    "kr": 1,
+    "s": [
+     "C3",
+     "C12"
+    ]
+   },
+   {
+    "cat": "푸드테크",
+    "co": "그래핀스퀘어",
+    "p": "그래핀 인덕션 하이브리드 쿠커",
+    "d": "인덕션과 줄(Joule) 가열을 한 조리 영역에 결합",
+    "kr": 1,
+    "s": [
+     "C3",
+     "C14"
+    ]
+   },
+   {
+    "cat": "차량 엔터테인먼트",
+    "co": "현대모비스",
+    "p": "M-무빙 디스플레이",
+    "d": "공간에 맞춰 움직이는 차량용 디스플레이 플랫폼",
+    "kr": 1,
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "cat": "컴퓨터 하드웨어 · 게이밍",
+    "co": "엔비디아",
+    "p": "베라(Vera) CPU · DLSS 5",
+    "d": "데이터센터용 CPU와 그래픽 기술로 2개 부문 최고혁신상",
+    "s": [
+     "C3",
+     "C16"
+    ]
+   },
+   {
+    "cat": "헤드폰·개인 오디오",
+    "co": "앤커",
+    "p": "사운드코어 리버티 5 Pro Max",
+    "d": "",
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "cat": "로보틱스",
+    "co": "갤봇(GALBOT)",
+    "p": "Galbot ET1",
+    "d": "",
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "cat": "스마트홈",
+    "co": "유니유니",
+    "p": "SAVVY SPACE AI",
+    "d": "사생활을 지키며 공간 안전을 살피는 AI",
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "cat": "XR·공간 컴퓨팅",
+    "co": "퀄컴",
+    "p": "스냅드래곤 리얼리티 엘리트 플랫폼",
+    "d": "",
+    "s": [
+     "C3"
+    ]
+   }
+  ],
+  "kr_h": "국내 주요 기업 수상 현황",
+  "kr": [
+   {
+    "co": "삼성전자",
+    "n": "19개 · 최고혁신상 4개",
+    "d": "영상디스플레이 13·생활가전 1·모바일 2·반도체 3. 최고혁신상은 영상디스플레이 2개와 갤럭시 Z 폴드8·폴드8 울트라. 생활가전은 세탁건조 일체형 ‘비스포크 AI 콤보’, 반도체는 LPDDR5X SOCAMM2·DDR5 RDIMM·UFS 5.0.",
+    "s": [
+     "C9"
+    ]
+   },
+   {
+    "co": "LG전자",
+    "n": "8개 제품",
+    "d": "최고혁신상 ‘시그니처 올레드 T6’(아트테크) 외에 무선 월페이퍼 TV ‘시그니처 올레드 W’, 주사율 1,000Hz 울트라기어 게이밍 모니터, 워시타워, 헤어드라이어, 시그니처 월오븐 등. 전체 목록은 1월 4일 공개.",
+    "s": [
+     "C10"
+    ]
+   },
+   {
+    "co": "LG 계열사 · 삼성SDI",
+    "n": "부품·배터리",
+    "d": "LG디스플레이 휴머노이드 로봇용 ‘리얼 페이스 디스플레이’, LG이노텍 차량 조명 ‘넥슬라이드 C+’(3년 연속), LG에너지솔루션 배터리 진단 ‘리.펄스’(진단 7시간 이상 → 10분 이내), 삼성SDI UPS용 배터리 ‘U8A3-UPS’.",
+    "s": [
+     "C11"
+    ]
+   },
+   {
+    "co": "세라젬",
+    "n": "9개 · 8개 제품",
+    "d": "AI 웰니스 홈, AI 센서 포드 & 스마트 요람 등. 4년 연속 수상으로 누적 30개.",
+    "s": [
+     "C13"
+    ]
+   },
+   {
+    "co": "한국콜마",
+    "n": "3개 · 최고혁신상 1개",
+    "d": "크로마 플로우(뷰티테크 최고혁신상 + AI 혁신상), 피부 관리 기기 루미젯 프로(AI 혁신상). 현장 부스는 베네시안 엑스포 56139.",
+    "s": [
+     "C12"
+    ]
+   },
+   {
+    "co": "스타트업 · 지자체",
+    "n": "저변 확대",
+    "d": "최고혁신상 한국 23개 중 19개가 중견기업·대학 창업 기업·스타트업 몫. 서울시 지원 기업 27곳이 혁신상 34개, 대전 기업 10곳이 수상(유니플라텍 최고혁신상).",
+    "s": [
+     "C8",
+     "C16",
+     "C7"
+    ]
+   }
+  ],
+  "home_h": "가전레이더 픽 — 생활가전·주방 수상작",
+  "home": [
+   {
+    "p": "삼성 비스포크 AI 콤보",
+    "d": "세탁건조 일체형 · 삼성 생활가전 부문 혁신상",
+    "s": [
+     "C9"
+    ]
+   },
+   {
+    "p": "LG 워시타워",
+    "d": "AI 워시·AI 드라이 · 히든 힌지 디자인으로 공간 효율",
+    "s": [
+     "C10"
+    ]
+   },
+   {
+    "p": "LG 헤어드라이어 · 시그니처 월오븐",
+    "d": "차별화된 기류 제어 / 정밀 가열에 AI 기능 결합",
+    "s": [
+     "C10"
+    ]
+   },
+   {
+    "p": "그래핀스퀘어 하이브리드 쿠커",
+    "d": "얇고 투명한 그래핀 필름이 최대 500℃까지 가열 · 회사는 에너지 약 30% 절감을 내세움",
+    "s": [
+     "C14"
+    ]
+   },
+   {
+    "p": "MYCO-LOOP(오레브·한서대)",
+    "d": "버리는 음식물 찌꺼기로 식용 버섯을 키우는 주방 가전 · 푸드테크 혁신상",
+    "s": [
+     "C15"
+    ]
+   },
+   {
+    "p": "세라젬 AI 웰니스 홈",
+    "d": "AI 부문 혁신상 · 세라젬은 8개 제품으로 혁신상 9개",
+    "s": [
+     "C18",
+     "C13"
+    ]
+   }
+  ],
+  "watch_h": "관전 포인트",
+  "why_l": "Why it matters",
+  "watch": [
+   {
+    "t": "피지컬 AI·로봇이 주인공",
+    "f": "로보틱스 부문 출품이 74% 늘었고, 삼성전자는 CES 2027에서 자체 개발 휴머노이드를 처음 공개한다고 보도됐습니다. LG디스플레이는 로봇 얼굴용 디스플레이로 혁신상을 받았습니다.",
+    "w": "로봇이 전시용 콘셉트를 넘어 디스플레이 같은 부품 공급망까지 붙는 단계로 읽힙니다.",
+    "s": [
+     "C3",
+     "C17",
+     "C11"
+    ]
+   },
+   {
+    "t": "한국 수상 비중, 절반을 넘다",
+    "f": "1차 공개분 392건 중 226건(57.7%)이 한국 몫으로 전년 최종 집계(49.7%)보다 높고, 최고혁신상은 38개 중 23개를 받았습니다.",
+    "w": "대기업보다 스타트업·대학·지자체 지원 기업의 수상이 크게 늘어난 결과로 읽힙니다. 1월 4일 추가 공개 뒤 최종 비중은 달라질 수 있습니다.",
+    "s": [
+     "C7",
+     "C8"
+    ]
+   },
+   {
+    "t": "TV는 ‘투명·무선’ 경쟁",
+    "f": "LG 올레드 TV는 투명·무선 올레드 T6로 5년 연속 최고혁신상을 받았고, 삼성전자는 영상디스플레이 부문에서만 13개를 받았습니다.",
+    "w": "화질에 더해 설치 자유도와 인테리어 가치가 프리미엄 TV의 차별점이 되는 흐름으로 읽힙니다.",
+    "s": [
+     "C10",
+     "C9"
+    ]
+   },
+   {
+    "t": "생활가전은 ‘AI + 일체형’",
+    "f": "삼성 비스포크 AI 콤보와 LG 워시타워가 나란히 혁신상을 받았고, 주방에서는 그래핀 하이브리드 쿠커가 푸드테크 최고혁신상을 받았습니다.",
+    "w": "공간을 줄이는 일체형 설계와 AI 자동화가 2027년 생활가전의 핵심 메시지로 읽힙니다. 소싱 관점에서는 전시 이후 국내 출시 일정과 가격을 지켜볼 만합니다.",
+    "s": [
+     "C9",
+     "C10",
+     "C14"
+    ]
+   }
+  ],
+  "more_h": "공식 자료 바로가기",
+  "links": [
+   {
+    "t": "CES 혁신상 2027 전체 수상작",
+    "u": "https://www.ces.tech/ces-innovation-awards/"
+   },
+   {
+    "t": "CES 2027 기조연설 일정",
+    "u": "https://www.ces.tech/keynote"
+   },
+   {
+    "t": "CES 2027 개최일·운영 시간",
+    "u": "https://www.ces.tech/About-CES/Dates-and-Hours.aspx"
+   }
+  ],
+  "src_h": "이 특집의 출처",
+  "note": "이 특집은 2026년 12월 1일 호에만 싣습니다. 일정·시간은 CTA 공식 사이트 기준이며 바뀔 수 있습니다. ‘~로 읽힙니다’는 가전레이더의 해석입니다.",
+  "subj": "미리 보는 CES 2027",
+  "more_open": "특집 이어 보기 ▾",
+  "more_sub": "관전 포인트 · 국내 기업별 수상 · 생활가전 픽 · 한국시간 일정 · 출처"
+ },
+ "en": {
+  "kicker": "Special · CES 2027 Preview",
+  "title": "D-36: CES 2027 at a glance — dates and Innovation Awards",
+  "lead": "CES 2027, the world's largest tech and appliance show, runs Jan. 6 (Wed) to Jan. 9 (Sat), 2027 in Las Vegas. Here are the Innovation Award honorees CTA first revealed on Nov. 9 and the key schedule in Korea time. Tap a source to open the original.",
+  "facts": [
+   {
+    "k": "Dates",
+    "v": "Jan. 6 (Wed) – Jan. 9 (Sat), 2027 · 4 days",
+    "s": [
+     "C1"
+    ]
+   },
+   {
+    "k": "Venue",
+    "v": "Las Vegas · LVCC, Venetian Expo and more",
+    "s": [
+     "C19"
+    ]
+   },
+   {
+    "k": "Exhibit hours (local)",
+    "v": "Jan 6 10am–6pm · Jan 7–8 9am–6pm · Jan 9 9am–4pm",
+    "s": [
+     "C2"
+    ]
+   },
+   {
+    "k": "Media days",
+    "v": "Jan. 4 (Mon) – Jan. 5 (Tue), Mandalay Bay",
+    "s": [
+     "C2"
+    ]
+   },
+   {
+    "k": "Innovation Awards Showcase",
+    "v": "Venetian, booth #50243",
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "k": "Standard Pass",
+    "v": "$149 through Nov. 30 → $349 from Dec. 1",
+    "s": [
+     "C6"
+    ]
+   }
+  ],
+  "tl_h": "Key schedule in Korea time",
+  "tl_note": "Korea is 17 hours ahead of Las Vegas (Pacific Standard Time). Keynote times follow the official CES schedule.",
+  "tl_cols": [
+   "Korea (KST)",
+   "Las Vegas",
+   "Event"
+  ],
+  "tl": [
+   {
+    "kst": "Jan 5 (Tue)",
+    "lv": "Jan 4 (Mon)",
+    "t": "Media days begin · embargoed honorees revealed",
+    "s": [
+     "C2",
+     "C3"
+    ]
+   },
+   {
+    "kst": "Jan 6 (Wed) 11:30",
+    "lv": "Jan 5 (Tue) 18:30",
+    "t": "Keynote — Waymo co-CEO Tekedra Mawakana",
+    "s": [
+     "C4"
+    ]
+   },
+   {
+    "kst": "Jan 7 (Thu) 01:30",
+    "lv": "Jan 6 (Wed) 08:30",
+    "t": "Keynote — Stellantis CEO Antonio Filosa",
+    "s": [
+     "C4"
+    ]
+   },
+   {
+    "kst": "Jan 7 (Thu) 03:00",
+    "lv": "Jan 6 (Wed) 10:00",
+    "t": "Show floor opens",
+    "s": [
+     "C2"
+    ]
+   },
+   {
+    "kst": "Jan 7 (Thu) 04:00",
+    "lv": "Jan 6 (Wed) 11:00",
+    "t": "Keynote — WPP CEO Cindy Rose",
+    "s": [
+     "C4"
+    ]
+   },
+   {
+    "kst": "Jan 7 (Thu) 07:00",
+    "lv": "Jan 6 (Wed) 14:00",
+    "t": "Keynote — Warner Music Group CEO Robert Kyncl",
+    "s": [
+     "C4"
+    ]
+   },
+   {
+    "kst": "Jan 7 (Thu) 10:00",
+    "lv": "Jan 6 (Wed) 17:00",
+    "t": "Keynote — Lenovo chairman Yuanqing Yang, Tech World @ CES at Sphere",
+    "s": [
+     "C4",
+     "C5"
+    ]
+   },
+   {
+    "kst": "Jan 10 (Sun) 09:00",
+    "lv": "Jan 9 (Sat) 16:00",
+    "t": "Show closes",
+    "s": [
+     "C2"
+    ]
+   }
+  ],
+  "st_h": "CES Innovation Awards 2027 in numbers",
+  "stats": [
+   {
+    "v": "~4,000",
+    "u": "",
+    "l": "Submissions · up 10%, a record",
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "v": "392",
+    "u": "",
+    "l": "Awards in first release (349 products)",
+    "s": [
+     "C7"
+    ]
+   },
+   {
+    "v": "57.7",
+    "u": "%",
+    "l": "Korean share (226 awards · 49.7% last year)",
+    "s": [
+     "C7"
+    ]
+   },
+   {
+    "v": "23",
+    "u": "/ 38",
+    "l": "Best of Innovation awards to Korea (first release)",
+    "s": [
+     "C8"
+    ]
+   },
+   {
+    "v": "74",
+    "u": "%↑",
+    "l": "Growth in Robotics submissions",
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "v": "55.3",
+    "u": "%",
+    "l": "Honored products using AI (193)",
+    "s": [
+     "C7"
+    ]
+   }
+  ],
+  "st_note": "Award counts and shares are a tally of CTA's first release by consultancy Kimventures. Embargoed products are revealed on Jan. 4, so final figures may change.",
+  "best_h": "Best of Innovation highlights",
+  "best_sub": "Top-scoring product in each category · CTA first release · 'Korea' marks Korean companies",
+  "kr_tag": "Korea",
+  "best": [
+   {
+    "cat": "Art Tech (new)",
+    "co": "LG Electronics",
+    "p": "LG SIGNATURE OLED T6",
+    "d": "Transparent, wireless OLED TV; LG OLED's fifth straight Best of Innovation",
+    "kr": 1,
+    "s": [
+     "C3",
+     "C10"
+    ]
+   },
+   {
+    "cat": "Mobile Devices",
+    "co": "Samsung",
+    "p": "Galaxy Z Fold8 · Z Fold8 Ultra",
+    "d": "Both models named Best of Innovation",
+    "kr": 1,
+    "s": [
+     "C3",
+     "C9"
+    ]
+   },
+   {
+    "cat": "Beauty Tech",
+    "co": "Kolmar Korea",
+    "p": "ChromaFlow",
+    "d": "AI personalized lip-product system; second straight Beauty Tech win",
+    "kr": 1,
+    "s": [
+     "C3",
+     "C12"
+    ]
+   },
+   {
+    "cat": "Food Tech",
+    "co": "Graphene Square",
+    "p": "Graphene Induction Hybrid Cooker",
+    "d": "Induction and Joule heating in one cooking zone",
+    "kr": 1,
+    "s": [
+     "C3",
+     "C14"
+    ]
+   },
+   {
+    "cat": "In-Vehicle Entertainment",
+    "co": "Hyundai Mobis",
+    "p": "M-Moving Display",
+    "d": "Space-adaptive in-car display platform",
+    "kr": 1,
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "cat": "Computer Hardware · Gaming",
+    "co": "NVIDIA",
+    "p": "Vera CPU · DLSS 5",
+    "d": "Best of Innovation in two categories",
+    "s": [
+     "C3",
+     "C16"
+    ]
+   },
+   {
+    "cat": "Headphones & Personal Audio",
+    "co": "Anker",
+    "p": "soundcore Liberty 5 Pro Max",
+    "d": "",
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "cat": "Robotics",
+    "co": "GALBOT",
+    "p": "Galbot ET1",
+    "d": "",
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "cat": "Smart Home",
+    "co": "uniuni",
+    "p": "SAVVY SPACE AI",
+    "d": "Privacy-preserving safety AI for any space",
+    "s": [
+     "C3"
+    ]
+   },
+   {
+    "cat": "XR & Spatial Computing",
+    "co": "Qualcomm",
+    "p": "Snapdragon Reality Elite Platform",
+    "d": "",
+    "s": [
+     "C3"
+    ]
+   }
+  ],
+  "kr_h": "Korean companies at a glance",
+  "kr": [
+   {
+    "co": "Samsung Electronics",
+    "n": "19 awards · 4 Best of Innovation",
+    "d": "Visual display 13, home appliances 1, mobile 2, semiconductors 3. Best of Innovation: two visual display products plus Galaxy Z Fold8 and Fold8 Ultra. Appliance honoree: Bespoke AI Combo washer-dryer; chips: LPDDR5X SOCAMM2, DDR5 RDIMM, UFS 5.0.",
+    "s": [
+     "C9"
+    ]
+   },
+   {
+    "co": "LG Electronics",
+    "n": "8 products",
+    "d": "Besides Best of Innovation SIGNATURE OLED T6 (Art Tech): wireless wallpaper TV SIGNATURE OLED W, a 1,000Hz UltraGear gaming monitor, WashTower, a hair dryer and a SIGNATURE wall oven. Full list on Jan. 4.",
+    "s": [
+     "C10"
+    ]
+   },
+   {
+    "co": "LG affiliates · Samsung SDI",
+    "n": "Parts & batteries",
+    "d": "LG Display Real Face Display for humanoid robots, LG Innotek Nexlide C+ car lighting (third year), LG Energy Solution Re.Pulse battery diagnostics (7+ hours → under 10 minutes), Samsung SDI U8A3-UPS battery.",
+    "s": [
+     "C11"
+    ]
+   },
+   {
+    "co": "Ceragem",
+    "n": "9 awards · 8 products",
+    "d": "Including AI Wellness Home and AI Sensor Pod & Smart Crib; fourth straight year, 30 awards in total.",
+    "s": [
+     "C13"
+    ]
+   },
+   {
+    "co": "Kolmar Korea",
+    "n": "3 awards · 1 Best of Innovation",
+    "d": "ChromaFlow (Beauty Tech Best of Innovation + AI honoree) and LumiJet Pro skin-care device (AI honoree). Booth 56139, Venetian Expo.",
+    "s": [
+     "C12"
+    ]
+   },
+   {
+    "co": "Startups · regions",
+    "n": "Broader base",
+    "d": "19 of Korea's 23 Best of Innovation awards went to mid-sized firms, university spin-offs and startups. 27 Seoul-backed firms won 34 awards; 10 Daejeon firms won (UNIPLATEK took Best of Innovation).",
+    "s": [
+     "C8",
+     "C16",
+     "C7"
+    ]
+   }
+  ],
+  "home_h": "Gajeon Radar picks — home and kitchen honorees",
+  "home": [
+   {
+    "p": "Samsung Bespoke AI Combo",
+    "d": "All-in-one washer-dryer · Samsung's appliance honoree",
+    "s": [
+     "C9"
+    ]
+   },
+   {
+    "p": "LG WashTower",
+    "d": "AI Wash and AI Dry · hidden-hinge design saves space",
+    "s": [
+     "C10"
+    ]
+   },
+   {
+    "p": "LG hair dryer · SIGNATURE wall oven",
+    "d": "Airflow control / precise heating with AI",
+    "s": [
+     "C10"
+    ]
+   },
+   {
+    "p": "Graphene Square hybrid cooker",
+    "d": "Thin transparent graphene film heats up to 500°C · maker claims about 30% energy savings",
+    "s": [
+     "C14"
+    ]
+   },
+   {
+    "p": "MYCO-LOOP (OREV/Hanseo University)",
+    "d": "Kitchen appliance that grows edible mushrooms from food scraps · Food Tech honoree",
+    "s": [
+     "C15"
+    ]
+   },
+   {
+    "p": "Ceragem AI Wellness Home",
+    "d": "AI category honoree · Ceragem won 9 awards for 8 products",
+    "s": [
+     "C18",
+     "C13"
+    ]
+   }
+  ],
+  "watch_h": "What to watch",
+  "why_l": "Why it matters",
+  "watch": [
+   {
+    "t": "Physical AI and robots take center stage",
+    "f": "Robotics submissions rose 74%, Samsung is reported to unveil its first in-house humanoid at CES 2027, and LG Display won for a robot-face display.",
+    "w": "Robots appear to be moving beyond show concepts to the point where component supply chains such as displays are forming around them.",
+    "s": [
+     "C3",
+     "C17",
+     "C11"
+    ]
+   },
+   {
+    "t": "Korea passes the halfway mark",
+    "f": "226 of 392 first-release awards (57.7%) went to Korea, above last year's final 49.7%, including 23 of 38 Best of Innovation awards.",
+    "w": "This reads as a surge in startups, universities and regionally backed firms rather than big companies. Final shares may shift after the Jan. 4 release.",
+    "s": [
+     "C7",
+     "C8"
+    ]
+   },
+   {
+    "t": "TVs compete on transparent and wireless",
+    "f": "LG OLED won a fifth straight Best of Innovation with the transparent, wireless OLED T6; Samsung won 13 awards in visual display alone.",
+    "w": "Beyond picture quality, installation freedom and interior value appear to be the new premium-TV differentiators.",
+    "s": [
+     "C10",
+     "C9"
+    ]
+   },
+   {
+    "t": "Home appliances: AI plus all-in-one",
+    "f": "Samsung's Bespoke AI Combo and LG's WashTower were both honored, and a graphene hybrid cooker took Food Tech Best of Innovation.",
+    "w": "Space-saving all-in-one designs and AI automation read as the core 2027 appliance message. For sourcing, watch for Korean launch dates and prices after the show.",
+    "s": [
+     "C9",
+     "C10",
+     "C14"
+    ]
+   }
+  ],
+  "more_h": "Official links",
+  "links": [
+   {
+    "t": "All CES Innovation Awards 2027 honorees",
+    "u": "https://www.ces.tech/ces-innovation-awards/"
+   },
+   {
+    "t": "CES 2027 keynotes",
+    "u": "https://www.ces.tech/keynote"
+   },
+   {
+    "t": "CES 2027 dates and hours",
+    "u": "https://www.ces.tech/About-CES/Dates-and-Hours.aspx"
+   }
+  ],
+  "src_h": "Sources for this special",
+  "note": "This special runs only in the Dec. 1, 2026 issue. Dates and times follow the official CTA site and may change. Lines such as 'reads as' are Gajeon Radar's interpretation.",
+  "subj": "CES 2027 Preview",
+  "more_open": "Continue the special ▾",
+  "more_sub": "What to watch · Korean companies · home picks · Korea-time schedule · sources"
+ }
+}

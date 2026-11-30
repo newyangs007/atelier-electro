@@ -660,6 +660,10 @@ mark{background:#ffe1dc;color:inherit;border-radius:3px;padding:0 1px}
 
 @media(max-width:600px){.ins{padding:12px 14px;gap:6px}.ins-k b{font-size:23px}.ins h3{font-size:16px}.ins-w p{font-size:13.5px}
 .ins-fact{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
+
+/* 특집(specials/날짜.json 이 있는 호에만) */
+#special:empty,#special[hidden]{display:none!important}section.spx-sec{padding-top:22px}.toc a.tsp{color:#fff;background:#e0301e;border-color:#e0301e}
+/*__SPCSS__*/
 </style>
 </head>
 <body>
@@ -673,7 +677,7 @@ mark{background:#ffe1dc;color:inherit;border-radius:3px;padding:0 1px}
   </div>
   <nav class="tabs" aria-label="호수·목차"><div class="wrap tw">
     <button type="button" class="ed-chip" id="ed-chip" aria-haspopup="dialog" aria-controls="arc" title="호수 선택·과월호"><svg class="cal" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="3" width="13" height="11.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M1.5 6.5h13M5 1.5v3M11 1.5v3" stroke="currentColor" stroke-width="1.6"/></svg><span id="ed-chip-t">No.</span><span class="cv">▼</span></button>
-    <div class="toc" id="toc"><a href="#brief">브리핑</a><a href="#insights">인사이트</a><a href="#picks">추천템 TOP3</a><a href="#news">뉴스·특가</a><a class="xm" href="#products">제품</a><a class="xm" href="#subscribe">구독</a><a class="xm" href="#launches">신제품</a></div>
+    <div class="toc" id="toc"><a href="#brief">브리핑</a><a class="tsp" href="#special" id="toc-sp" hidden></a><a href="#insights">인사이트</a><a href="#picks">추천템 TOP3</a><a href="#news">뉴스·특가</a><a class="xm" href="#products">제품</a><a class="xm" href="#subscribe">구독</a><a class="xm" href="#launches">신제품</a></div>
   </div></nav>
 </header>
 <div class="past" id="past"><div class="wrap" id="past-in"></div></div>
@@ -692,6 +696,7 @@ mark{background:#ffe1dc;color:inherit;border-radius:3px;padding:0 1px}
   <div class="hside"><div class="kfigs" id="kfigs" role="list" aria-label="핵심 숫자"></div>
   <button type="button" class="kmore" id="kmore" aria-expanded="false" aria-controls="trends">숫자 전체·이번 주 흐름·나라별 보기 <span aria-hidden="true">▾</span></button></div>
 </div></section>
+<section class="sec spx-sec" id="special" aria-label="특집"></section>
 <div class="wrap"><div class="adslot adbox" id="ad-slot-top" data-slot="top" hidden><!-- [AdSense 상단 슬롯] 수동으로 넣을 때: <span class="adlabel">광고</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5779293511896982" data-ad-slot="(슬롯 ID)" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script> 를 붙여 넣고 hidden 속성을 지우세요. tools/config.json 의 ads.slots.top 에 슬롯 ID 를 넣으면 자동으로 들어갑니다. --></div></div>
 <section class="sec" id="insights" aria-labelledby="ins-h"><div class="wrap"><span id="trends" class="anchor"></span>
   <div class="sh"><div><h2 id="ins-h">오늘의 가전·AI·로봇 트렌드 인사이트</h2><p>숫자 하나와 그 숫자가 왜 중요한지 · 출처 원문 연결</p></div></div>
@@ -960,6 +965,7 @@ mark{background:#ffe1dc;color:inherit;border-radius:3px;padding:0 1px}
     j.picks=cpOnly(j.picks);D=j;grp=firstGrp(j);sub='';brand='';shown=PER;ncat='all';npg=1;lmon='';lpg=1;
     var E=j.edition;
     $('ed-label').textContent=E.label;
+    var SPX=(window.AE_SP||{})[E.date],spe=$('special'),spt=$('toc-sp');if(spe){spe.innerHTML=SPX?'<div class="wrap">'+(SPX[LANG]||SPX.ko)+'</div>':'';spe.hidden=!SPX;}if(spt){spt.hidden=!SPX;spt.textContent=SPX?(SPX['toc_'+LANG]||SPX.toc_ko):'';}
     var HS=heroSrc(j),H0=j.sources[HS[0]];
     $('hero-title').innerHTML=H0?'<a href="'+esc(sU(H0))+'" target="_blank" rel="noopener">'+j.cover.title+'</a>':j.cover.title;
     fitTitle();

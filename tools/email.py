@@ -20,6 +20,8 @@ j = json.load(open(a.issue, encoding="utf-8"))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import newsdedup as _ND
 _ND.dedup(j)  # 같은 소식을 다룬 중복 뉴스는 한 건만
+import special as _SPX
+_SP = _SPX.load(j["edition"]["date"])  # 특집: specials/<이 호 날짜>.json 이 있을 때만
 ed = j["edition"]
 strip = lambda s: re.sub("<[^>]+>", "", s)
 e = html.escape
@@ -224,6 +226,7 @@ body = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="color-sc
 <a href="{e(hero_u)}" target="_blank" style="display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:#e0301e;text-decoration:none">출처 바로가기 &rarr;</a>
 {('<table role="presentation" cellpadding="0" cellspacing="0" width="100%%" style="margin-top:16px"><tr><td bgcolor="#fff1ef" style="background:#fff1ef;border-left:5px solid #e0301e;padding:14px 16px"><span style="font-size:32px;font-weight:900;color:#e0301e">%s</span><br><span style="font-size:14px;font-weight:600;color:#222222">%s</span></td></tr></table>' % (e(num["stat"]), e(num["sl"]))) if num else ''}
 </td></tr>
+{_SPX.email_html(_SP) if _SP else ""}
 {sec("오늘의 가전뉴스 5", "POINT NEWS", news_rows)}
 {sec("오늘의 추천템 3", "가전레이더 MD PICK", chosen_html)}
 {more_html}
@@ -246,7 +249,9 @@ txt = "가전레이더 GAJEON RADAR\n가전의 내일을 가장 먼저 읽다 ·
     "\n".join("- %s %s" % (n["h"], nlink(n)) for n in news3),
     "\n".join("- %s %s (★%.1f) %s" % (p["name"], p["price"], score(p), p.get("cp") or SITE + slug(p)) for p in chosen + more), SITE, unsub, " · ".join(x for x in [SND.get("name") or "가전레이더", SND.get("email") or "newyangs007@gmail.com", SND.get("phone", ""), SND.get("addr", "")] if x))
 open("out/email.html", "w", encoding="utf-8").write(body)
+if _SP:
+    txt = txt.replace("\n\n오늘의 가전뉴스 5", "\n\n" + _SPX.email_txt(_SP) + "\n\n오늘의 가전뉴스 5", 1)
 open("out/email.txt", "w", encoding="utf-8").write(txt)
 miss = [k for k in ("phone", "addr") if not SND.get(k)]
-print(json.dumps({"subject": "(광고) [가전레이더 %s] %s" % (no, hook), "preheader": pre, "images": imgs,
+print(json.dumps({"subject": "(광고) [가전레이더 %s] %s%s" % (no, ("[특집] " + (_SP["ko"].get("subj") or _SP["ko"]["kicker"]) + " · ") if _SP else "", hook), "preheader": pre, "images": imgs,
                   "warn": ("config.sender에 %s가 비어 있습니다(정보통신망법 시행령 별표 6: 전송자 명칭·이메일·전화번호·주소 표시)" % ", ".join(miss)) if miss else ""}, ensure_ascii=False))

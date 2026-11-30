@@ -150,6 +150,14 @@ for p in latest['picks']:
 cfg = json.load(open(T + '/config.json', encoding='utf-8')) if os.path.exists(T + '/config.json') else {}
 dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 t = open(T + '/template.html', encoding='utf-8').read()
+# ---- 특집: specials/YYYY-MM-DD.json 이 있는 호에만(홈페이지는 보고 있는 호 날짜와 같을 때만 표시) ----
+import special as SPX
+_SPALL = {d: v for d, v in SPX.load_all().items() if d in FULL}
+_SPMAP = {d: {'ko': SPX.web_html(v, 'ko'), 'en': SPX.web_html(v, 'en'), 'toc_ko': v.get('toc_ko', '특집'), 'toc_en': v.get('toc_en', 'Special')} for d, v in _SPALL.items()}
+ST.SPECIAL_HTML = {d: {'ko': SPX.page_html(v, 'ko'), 'en': SPX.page_html(v, 'en')} for d, v in _SPALL.items()}
+if latest['edition']['date'] in _SPALL:
+    print('special: included for', latest['edition']['date'])
+t = t.replace('/*__SPCSS__*/', SPX.CSS)
 _bm = re.search(r'<div class="biz">비즈니스 협업 환영 : (.*?)</div>', t)
 BIZ_SNIP = _bm.group(1) if _bm else ''
 t = t.replace('/*__BRANDS__*/', open(T + '/brands.json', encoding='utf-8').read())
@@ -169,10 +177,13 @@ BCSS = ('body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo","Noto San
         '.bl{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}.bl a{display:flex;flex-direction:column;background:#fff;border:1px solid #e5e5e5;border-radius:12px;padding:12px;color:#111;text-decoration:none}'
         '.bl span{font-size:12.5px;color:#666}.bl em{font-style:normal;font-size:12.5px;color:#e0301e;font-weight:700}'
         '.note{font-size:12.5px;color:#777;margin:18px 0}footer{padding:28px 16px;color:#777;font-size:12px}')
-t = t.replace('<!--__VERIFY__-->', ADS + '\n' + '\n'.join(cfg.get('verify', [])) + '\n<script>window.AE_FORM=%s;window.AE_STATS=%s;window.AE_ADS=%s;</script>' % (dump(cfg.get('form')), dump(cfg.get('stats')), dump(cfg.get('ads'))))
+t = t.replace('<!--__VERIFY__-->', ADS + '\n' + '\n'.join(cfg.get('verify', [])) + '\n<script>window.AE_FORM=%s;window.AE_STATS=%s;window.AE_ADS=%s;window.AE_SP=%s;</script>' % (dump(cfg.get('form')), dump(cfg.get('stats')), dump(cfg.get('ads')), dump(_SPMAP)))
 t = t.replace('<!--__JSONLD__-->', ST.jsonld_index(latest))
 t = t.replace('<!--__FAQ__-->', ST.faq_html(ST.faq(latest, 'ko')))
-t = ST.inject(t, ST.ssr_index(latest))
+_ssr = ST.ssr_index(latest)
+if latest['edition']['date'] in _SPMAP:
+    _ssr['special'] = '<div class="wrap">' + _SPMAP[latest['edition']['date']]['ko'] + '</div>'
+t = ST.inject(t, _ssr)
 open('index.html', 'w', encoding='utf-8').write(t)
 
 # ---- product pages ----
@@ -396,8 +407,8 @@ for d, j in FULL.items():
     ko_u, en_u = SITE + 'issue/%s.html' % d, SITE + 'en/issue/%s.html' % d
     open('issue/%s.html' % d, 'w', encoding='utf-8').write(ST.page(j, 'ko', '../', ko_u, en_u))
     open('en/issue/%s.html' % d, 'w', encoding='utf-8').write(ST.page(j, 'en', '../../', en_u, ko_u))
-    open('issue/%s.md' % d, 'w', encoding='utf-8').write(ST.markdown(j, 'ko'))
-    open('en/issue/%s.md' % d, 'w', encoding='utf-8').write(ST.markdown(j, 'en'))
+    open('issue/%s.md' % d, 'w', encoding='utf-8').write(ST.markdown(j, 'ko') + (SPX.markdown(_SPALL[d], 'ko') if d in _SPALL else ''))
+    open('en/issue/%s.md' % d, 'w', encoding='utf-8').write(ST.markdown(j, 'en') + (SPX.markdown(_SPALL[d], 'en') if d in _SPALL else ''))
     pairs.append((ko_u, en_u))
 open('en/index.html', 'w', encoding='utf-8').write(ST.page(latest, 'en', '../', SITE + 'en/', SITE))
 
@@ -420,13 +431,14 @@ _te = re.sub(r'(<link rel="canonical" href=")[^"]*', r'\g<1>' + SITE + 'en/', _t
 _te = re.sub(r'(<meta property="og:url" content=")[^"]*', r'\g<1>' + SITE + 'en/', _te, count=1)
 _te = _te.replace('<a href="./" aria-current="true" hreflang="ko" lang="ko"', '<a href="./?lang=ko" hreflang="ko" lang="ko"', 1)
 _te = _te.replace('<a href="en/" hreflang="en"', '<a href="en/" aria-current="true" hreflang="en"', 1)
+_te = _te.replace('/*__SPCSS__*/', SPX.CSS)
 _te = _te.replace('/*__BRANDS__*/', open(T + '/brands.json', encoding='utf-8').read())
 _te = _te.replace('/*__ICONS__*/', open(T + '/icons.txt', encoding='utf-8').read())
 _te = _te.replace('__BUILT__', __import__('datetime').datetime.utcnow().__add__(__import__('datetime').timedelta(hours=9)).strftime('%m.%d %H:%M')).replace('/*__ARCHIVE__*/', dump(issues)).replace('/*__ISSUE__*/', dump(latest)).replace('/*__CPBAD__*/', dump(_BADCP))
 _anchor_fix = ("<script>window.AE_LANG='en';document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href^=\"#\"]');"
                "if(!a)return;var id=a.getAttribute('href').slice(1),el=id&&document.getElementById(id);if(!el)return;ev.preventDefault();el.scrollIntoView({behavior:'smooth'});"
                "try{history.replaceState(null,'',location.pathname+location.search+'#'+id);}catch(x){}},true);</script>")
-_te = _te.replace('<!--__VERIFY__-->', ADS + '\n' + _anchor_fix + '\n<script>window.AE_FORM=%s;window.AE_STATS=%s;window.AE_ADS=%s;</script>' % (dump(cfg.get('form')), dump(cfg.get('stats')), dump(cfg.get('ads'))))
+_te = _te.replace('<!--__VERIFY__-->', ADS + '\n' + _anchor_fix + '\n<script>window.AE_FORM=%s;window.AE_STATS=%s;window.AE_ADS=%s;window.AE_SP=%s;</script>' % (dump(cfg.get('form')), dump(cfg.get('stats')), dump(cfg.get('ads')), dump(_SPMAP)))
 _te = _te.replace('<!--__JSONLD__-->', '<script type="application/ld+json">%s</script>' % json.dumps({'@context': 'https://schema.org', '@type': 'WebPage', 'name': _EN_T, 'url': SITE + 'en/', 'inLanguage': 'en', 'isPartOf': {'@id': SITE + '#website'}}, ensure_ascii=False))
 _te = _te.replace('<!--__FAQ__-->', ST.faq_html(ST.faq(latest, 'en')))
 open('en/index.html', 'w', encoding='utf-8').write(_te)

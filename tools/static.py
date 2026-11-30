@@ -236,6 +236,7 @@ def inject(t, frag):
 
 # ---------------------------------------------------------------- full static issue page (KO / EN)
 NEIGHBORS = {}  # date -> (older, newer), set by build.py
+SPECIAL_HTML = {}  # date -> {'ko': html, 'en': html}, 특집(set by build.py)
 
 CSS = '''
 :root{--bg:#fff;--ink:#000;--ink2:#555;--rule:#ddd;--acc:#e0301e}
@@ -345,7 +346,7 @@ def page(issue, L, depth, url, alt_url, canonical=None):
     body += '<h1 class="cover">%s</h1><p class="deck">%s</p><div class="figs">' % (T['cover_title'], e(T['cover_deck']))
     body += ''.join('<div class="fig"><div class="v">%s<small>%s</small></div><div class="l">%s</div>%s</div>' % (
         e(f['v']), e(f['u']), e(T['figs'][i]), ''.join(src_link(S, s, L) for s in f.get('s', []))) for i, f in enumerate(issue['cover']['figs']))
-    body += '</div></div></div><main class="w">'
+    body += '</div></div></div><main class="w">' + (SPECIAL_HTML.get(d) or {}).get(L, '')
     body += '<section id="trends"><span class="eyebrow">01 · Trends</span><h2>%s</h2><div class="trs">' % U['trends']
     body += ''.join('<article class="tr"><div class="st">%s</div><div class="sl">%s</div><h3>%s</h3><p>%s</p>%s</article>' % (
         e(t['stat']), e(t['sl']), e(t['t']), e(t['line']), ''.join(src_link(S, s, L) for s in t.get('s', []))) for t in T['trends'])
