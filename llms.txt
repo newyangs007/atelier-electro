@@ -8,16 +8,17 @@
 - 쿠팡 링크는 쿠팡 파트너스 제휴 링크입니다
 
 ## 최신 호 / Latest issue
-- [2026-12-01 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-01.md): 中, 휴머노이드 수출 허가제 · 미니 LED TV 162%↑
-- [2026-12-01 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-01.html)
-- [2026-12-01 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-01.md)
+- [2026-12-02 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-02.md): 11월 수출 역대 최대 · 사이버먼데이 156억 달러
+- [2026-12-02 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-02.html)
+- [2026-12-02 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-02.md)
 - [English homepage](https://newyangs007.github.io/atelier-electro/en/)
 
-## AI가전 MD 셀렉트 (2026-12-01)
+## AI가전 MD 셀렉트 (2026-12-02)
 
-## 오늘의 추천템 (2026-12-01)
+## 오늘의 추천템 (2026-12-02)
 
 ## 지난 호 / Archive
+- [2026-12-02 No.011 11월 수출 역대 최대 · 사이버먼데이 156억 달러](https://newyangs007.github.io/atelier-electro/issue/2026-12-02.html)
 - [2026-12-01 No.010 中, 휴머노이드 수출 허가제 · 미니 LED TV 162%↑](https://newyangs007.github.io/atelier-electro/issue/2026-12-01.html)
 - [2026-11-30 No.009 美 블프 소매 5.8%↑ · 삼성 휴머노이드 CES 2027 데뷔](https://newyangs007.github.io/atelier-electro/issue/2026-11-30.html)
 - [2026-11-29 No.008 美 블프 온라인 131억 달러 · 로봇청소기 상위 5곳 모두 중국](https://newyangs007.github.io/atelier-electro/issue/2026-11-29.html)
