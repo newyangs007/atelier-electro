@@ -8,16 +8,17 @@
 - 쿠팡 링크는 쿠팡 파트너스 제휴 링크입니다
 
 ## 최신 호 / Latest issue
-- [2026-12-04 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-04.md): LG, 중저가 TV 中 BOE 외주화 협상
-- [2026-12-04 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-04.html)
-- [2026-12-04 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-04.md)
+- [2026-12-05 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-05.md): 한국 테크 소비 3년 만에 반등
+- [2026-12-05 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-05.html)
+- [2026-12-05 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-05.md)
 - [English homepage](https://newyangs007.github.io/atelier-electro/en/)
 
-## AI가전 MD 셀렉트 (2026-12-04)
+## AI가전 MD 셀렉트 (2026-12-05)
 
-## 오늘의 추천템 (2026-12-04)
+## 오늘의 추천템 (2026-12-05)
 
 ## 지난 호 / Archive
+- [2026-12-05 No.014 한국 테크 소비 3년 만에 반등](https://newyangs007.github.io/atelier-electro/issue/2026-12-05.html)
 - [2026-12-04 No.013 LG, 중저가 TV 中 BOE 외주화 협상](https://newyangs007.github.io/atelier-electro/issue/2026-12-04.html)
 - [2026-12-03 No.012 메모리 한파, 내년도 스마트폰·PC 두 자릿수↓](https://newyangs007.github.io/atelier-electro/issue/2026-12-03.html)
 - [2026-12-02 No.011 11월 수출 역대 최대 · 사이버먼데이 156억 달러](https://newyangs007.github.io/atelier-electro/issue/2026-12-02.html)
