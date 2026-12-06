@@ -8,16 +8,17 @@
 - 쿠팡 링크는 쿠팡 파트너스 제휴 링크입니다
 
 ## 최신 호 / Latest issue
-- [2026-12-06 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-06.md): 중소 공장 로봇에 1,728억 원
-- [2026-12-06 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-06.html)
-- [2026-12-06 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-06.md)
+- [2026-12-07 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-07.md): 휴머노이드 승부처는 17만 시간 데이터
+- [2026-12-07 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-07.html)
+- [2026-12-07 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-07.md)
 - [English homepage](https://newyangs007.github.io/atelier-electro/en/)
 
-## AI가전 MD 셀렉트 (2026-12-06)
+## AI가전 MD 셀렉트 (2026-12-07)
 
-## 오늘의 추천템 (2026-12-06)
+## 오늘의 추천템 (2026-12-07)
 
 ## 지난 호 / Archive
+- [2026-12-07 No.016 휴머노이드 승부처는 17만 시간 데이터](https://newyangs007.github.io/atelier-electro/issue/2026-12-07.html)
 - [2026-12-06 No.015 중소 공장 로봇에 1,728억 원](https://newyangs007.github.io/atelier-electro/issue/2026-12-06.html)
 - [2026-12-05 No.014 한국 테크 소비 3년 만에 반등](https://newyangs007.github.io/atelier-electro/issue/2026-12-05.html)
 - [2026-12-04 No.013 LG, 중저가 TV 中 BOE 외주화 협상](https://newyangs007.github.io/atelier-electro/issue/2026-12-04.html)
