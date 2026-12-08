@@ -8,16 +8,17 @@
 - 쿠팡 링크는 쿠팡 파트너스 제휴 링크입니다
 
 ## 최신 호 / Latest issue
-- [2026-12-08 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-08.md): 휴머노이드 누적 3만 8,000대, 메모리발 가격 쇼크
-- [2026-12-08 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-08.html)
-- [2026-12-08 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-08.md)
+- [2026-12-09 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-09.md): 프리미엄 TV 31%↑, 중국 TV는 17년 만의 최저
+- [2026-12-09 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-09.html)
+- [2026-12-09 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-09.md)
 - [English homepage](https://newyangs007.github.io/atelier-electro/en/)
 
-## AI가전 MD 셀렉트 (2026-12-08)
+## AI가전 MD 셀렉트 (2026-12-09)
 
-## 오늘의 추천템 (2026-12-08)
+## 오늘의 추천템 (2026-12-09)
 
 ## 지난 호 / Archive
+- [2026-12-09 No.018 프리미엄 TV 31%↑, 중국 TV는 17년 만의 최저](https://newyangs007.github.io/atelier-electro/issue/2026-12-09.html)
 - [2026-12-08 No.017 휴머노이드 누적 3만 8,000대, 메모리발 가격 쇼크](https://newyangs007.github.io/atelier-electro/issue/2026-12-08.html)
 - [2026-12-07 No.016 휴머노이드 승부처는 17만 시간 데이터](https://newyangs007.github.io/atelier-electro/issue/2026-12-07.html)
 - [2026-12-06 No.015 중소 공장 로봇에 1,728억 원](https://newyangs007.github.io/atelier-electro/issue/2026-12-06.html)
