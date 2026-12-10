@@ -633,6 +633,10 @@ if BIZ_SNIP:
             _h = _h[:_i] + _snip + _h[_i:]
         open(_f, 'w', encoding='utf-8').write(_h)
 
+# ---- 자동 요약 뉴스·영문판·목록 페이지 검색 제외(noindex) + 사이트맵 정리 (애드센스 대응, 2026-12-10) ----
+import importlib.util as _ilu
+_sn = _ilu.spec_from_file_location('seo_noindex', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'seo_noindex.py')); _snm = _ilu.module_from_spec(_sn); _sn.loader.exec_module(_snm); _snm.run()
+
 # ---- Apps Script 발송용 메일 템플릿(mail/today.json, mail/welcome.json) ----
 import subprocess as _sp, sys as _sys
 _sp.run([_sys.executable, 'tools/mailjson.py', 'issues/%s.json' % issues[0]['date']], check=True)
