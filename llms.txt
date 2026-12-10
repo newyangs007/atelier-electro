@@ -8,16 +8,17 @@
 - 쿠팡 링크는 쿠팡 파트너스 제휴 링크입니다
 
 ## 최신 호 / Latest issue
-- [2026-12-10 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-10.md): 美 PC 출하 13.6%↓, 오늘 AI 글라스 출격
-- [2026-12-10 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-10.html)
-- [2026-12-10 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-10.md)
+- [2026-12-11 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-11.md): 中 TV 고급형까지 침투, 휴머노이드 내년 15만 대
+- [2026-12-11 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-11.html)
+- [2026-12-11 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-11.md)
 - [English homepage](https://newyangs007.github.io/atelier-electro/en/)
 
-## AI가전 MD 셀렉트 (2026-12-10)
+## AI가전 MD 셀렉트 (2026-12-11)
 
-## 오늘의 추천템 (2026-12-10)
+## 오늘의 추천템 (2026-12-11)
 
 ## 지난 호 / Archive
+- [2026-12-11 No.020 中 TV 고급형까지 침투, 휴머노이드 내년 15만 대](https://newyangs007.github.io/atelier-electro/issue/2026-12-11.html)
 - [2026-12-10 No.019 美 PC 출하 13.6%↓, 오늘 AI 글라스 출격](https://newyangs007.github.io/atelier-electro/issue/2026-12-10.html)
 - [2026-12-09 No.018 프리미엄 TV 31%↑, 중국 TV는 17년 만의 최저](https://newyangs007.github.io/atelier-electro/issue/2026-12-09.html)
 - [2026-12-08 No.017 휴머노이드 누적 3만 8,000대, 메모리발 가격 쇼크](https://newyangs007.github.io/atelier-electro/issue/2026-12-08.html)
