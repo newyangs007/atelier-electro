@@ -8,16 +8,17 @@
 - 쿠팡 링크는 쿠팡 파트너스 제휴 링크입니다
 
 ## 최신 호 / Latest issue
-- [2026-12-12 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-12.md): 스마트폰 10억 대 붕괴 전망, 스마트 로봇 28.6%↑
-- [2026-12-12 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-12.html)
-- [2026-12-12 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-12.md)
+- [2026-12-13 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-13.md): 컴퓨터값 25.1%↑ 칩플레이션, 휴머노이드 3만 8,000대
+- [2026-12-13 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-13.html)
+- [2026-12-13 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-13.md)
 - [English homepage](https://newyangs007.github.io/atelier-electro/en/)
 
-## AI가전 MD 셀렉트 (2026-12-12)
+## AI가전 MD 셀렉트 (2026-12-13)
 
-## 오늘의 추천템 (2026-12-12)
+## 오늘의 추천템 (2026-12-13)
 
 ## 지난 호 / Archive
+- [2026-12-13 No.022 컴퓨터값 25.1%↑ 칩플레이션, 휴머노이드 3만 8,000대](https://newyangs007.github.io/atelier-electro/issue/2026-12-13.html)
 - [2026-12-12 No.021 스마트폰 10억 대 붕괴 전망, 스마트 로봇 28.6%↑](https://newyangs007.github.io/atelier-electro/issue/2026-12-12.html)
 - [2026-12-11 No.020 中 TV 고급형까지 침투, 휴머노이드 내년 15만 대](https://newyangs007.github.io/atelier-electro/issue/2026-12-11.html)
 - [2026-12-10 No.019 美 PC 출하 13.6%↓, 오늘 AI 글라스 출격](https://newyangs007.github.io/atelier-electro/issue/2026-12-10.html)
