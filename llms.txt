@@ -8,16 +8,17 @@
 - 쿠팡 링크는 쿠팡 파트너스 제휴 링크입니다
 
 ## 최신 호 / Latest issue
-- [2026-12-16 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-16.md): 삼성 세트 사업 8,000억 원 적자, 오늘 해법 찾는다
-- [2026-12-16 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-16.html)
-- [2026-12-16 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-16.md)
+- [2026-12-17 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-17.md): 재생 메모리폰, 내년 5,000만 대 넘을 전망
+- [2026-12-17 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-17.html)
+- [2026-12-17 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-17.md)
 - [English homepage](https://newyangs007.github.io/atelier-electro/en/)
 
-## AI가전 MD 셀렉트 (2026-12-16)
+## AI가전 MD 셀렉트 (2026-12-17)
 
-## 오늘의 추천템 (2026-12-16)
+## 오늘의 추천템 (2026-12-17)
 
 ## 지난 호 / Archive
+- [2026-12-17 No.026 재생 메모리폰, 내년 5,000만 대 넘을 전망](https://newyangs007.github.io/atelier-electro/issue/2026-12-17.html)
 - [2026-12-16 No.025 삼성 세트 사업 8,000억 원 적자, 오늘 해법 찾는다](https://newyangs007.github.io/atelier-electro/issue/2026-12-16.html)
 - [2026-12-15 No.024 스마트폰 AP 값 20% 인상, 청소 로봇 1위 다툼](https://newyangs007.github.io/atelier-electro/issue/2026-12-15.html)
 - [2026-12-14 No.023 청소 로봇 성장 2.9%로 둔화, 삼성 폰 목표 2억 3,000만 대](https://newyangs007.github.io/atelier-electro/issue/2026-12-14.html)
