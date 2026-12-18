@@ -8,16 +8,17 @@
 - 쿠팡 링크는 쿠팡 파트너스 제휴 링크입니다
 
 ## 최신 호 / Latest issue
-- [2026-12-18 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-18.md): 중국 로봇, 내년 2월부터 20자리 '신분증'
-- [2026-12-18 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-18.html)
-- [2026-12-18 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-18.md)
+- [2026-12-19 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-19.md): 삼성, D램 1위 탈환 전망…점유율 38%
+- [2026-12-19 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-19.html)
+- [2026-12-19 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-19.md)
 - [English homepage](https://newyangs007.github.io/atelier-electro/en/)
 
-## AI가전 MD 셀렉트 (2026-12-18)
+## AI가전 MD 셀렉트 (2026-12-19)
 
-## 오늘의 추천템 (2026-12-18)
+## 오늘의 추천템 (2026-12-19)
 
 ## 지난 호 / Archive
+- [2026-12-19 No.028 삼성, D램 1위 탈환 전망…점유율 38%](https://newyangs007.github.io/atelier-electro/issue/2026-12-19.html)
 - [2026-12-18 No.027 중국 로봇, 내년 2월부터 20자리 '신분증'](https://newyangs007.github.io/atelier-electro/issue/2026-12-18.html)
 - [2026-12-17 No.026 재생 메모리폰, 내년 5,000만 대 넘을 전망](https://newyangs007.github.io/atelier-electro/issue/2026-12-17.html)
 - [2026-12-16 No.025 삼성 세트 사업 8,000억 원 적자, 오늘 해법 찾는다](https://newyangs007.github.io/atelier-electro/issue/2026-12-16.html)
