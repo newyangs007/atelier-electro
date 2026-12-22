@@ -8,16 +8,17 @@
 - 쿠팡 링크는 쿠팡 파트너스 제휴 링크입니다
 
 ## 최신 호 / Latest issue
-- [2026-12-22 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-22.md): 갤럭시 메모리값 3.6배 뛰었다
-- [2026-12-22 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-22.html)
-- [2026-12-22 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-22.md)
+- [2026-12-23 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-23.md): LG, OLED TV 절반 차지했다
+- [2026-12-23 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-23.html)
+- [2026-12-23 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-23.md)
 - [English homepage](https://newyangs007.github.io/atelier-electro/en/)
 
-## AI가전 MD 셀렉트 (2026-12-22)
+## AI가전 MD 셀렉트 (2026-12-23)
 
-## 오늘의 추천템 (2026-12-22)
+## 오늘의 추천템 (2026-12-23)
 
 ## 지난 호 / Archive
+- [2026-12-23 No.032 LG, OLED TV 절반 차지했다](https://newyangs007.github.io/atelier-electro/issue/2026-12-23.html)
 - [2026-12-22 No.031 갤럭시 메모리값 3.6배 뛰었다](https://newyangs007.github.io/atelier-electro/issue/2026-12-22.html)
 - [2026-12-21 No.030 로봇청소기 출하 14.1% 꺾였다](https://newyangs007.github.io/atelier-electro/issue/2026-12-21.html)
 - [2026-12-20 No.029 휴머노이드 분기 출하 1만 6,000대 돌파](https://newyangs007.github.io/atelier-electro/issue/2026-12-20.html)
@@ -47,7 +48,6 @@
 - [2026-11-26 No.005 중국 TV가 앞섰고, 삼성 로봇은 CES로](https://newyangs007.github.io/atelier-electro/issue/2026-11-26.html)
 - [2026-11-25 No.004 OLED는 한국이 쥐고, 로봇은 돈을 벌러](https://newyangs007.github.io/atelier-electro/issue/2026-11-25.html)
 - [2026-11-24 No.003 TV는 中이 앞서고, 로봇청소기는 해외로](https://newyangs007.github.io/atelier-electro/issue/2026-11-24.html)
-- [2026-11-23 No.002 블프 마지막 주, AI 안경은 이미 품절](https://newyangs007.github.io/atelier-electro/issue/2026-11-23.html)
 
 ## Optional
 - [RSS](https://newyangs007.github.io/atelier-electro/rss.xml)
