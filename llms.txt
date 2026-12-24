@@ -8,16 +8,17 @@
 - 쿠팡 링크는 쿠팡 파트너스 제휴 링크입니다
 
 ## 최신 호 / Latest issue
-- [2026-12-24 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-24.md): K-로봇, 1.2조 반격
-- [2026-12-24 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-24.html)
-- [2026-12-24 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-24.md)
+- [2026-12-25 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-25.md): CES 2027, 542개 K-기업 출격
+- [2026-12-25 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-25.html)
+- [2026-12-25 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-25.md)
 - [English homepage](https://newyangs007.github.io/atelier-electro/en/)
 
-## AI가전 MD 셀렉트 (2026-12-24)
+## AI가전 MD 셀렉트 (2026-12-25)
 
-## 오늘의 추천템 (2026-12-24)
+## 오늘의 추천템 (2026-12-25)
 
 ## 지난 호 / Archive
+- [2026-12-25 No.034 CES 2027, 542개 K-기업 출격](https://newyangs007.github.io/atelier-electro/issue/2026-12-25.html)
 - [2026-12-24 No.033 K-로봇, 1.2조 반격](https://newyangs007.github.io/atelier-electro/issue/2026-12-24.html)
 - [2026-12-23 No.032 LG, OLED TV 절반 차지했다](https://newyangs007.github.io/atelier-electro/issue/2026-12-23.html)
 - [2026-12-22 No.031 갤럭시 메모리값 3.6배 뛰었다](https://newyangs007.github.io/atelier-electro/issue/2026-12-22.html)
@@ -47,7 +48,6 @@
 - [2026-11-28 No.007 애플·삼성, 美 폰 시장 82% 장악 · 미니 LED TV는 두 배 넘게](https://newyangs007.github.io/atelier-electro/issue/2026-11-28.html)
 - [2026-11-27 No.006 스마트폰 역대 최대 감소, 삼성은 가전을 쪼갰다](https://newyangs007.github.io/atelier-electro/issue/2026-11-27.html)
 - [2026-11-26 No.005 중국 TV가 앞섰고, 삼성 로봇은 CES로](https://newyangs007.github.io/atelier-electro/issue/2026-11-26.html)
-- [2026-11-25 No.004 OLED는 한국이 쥐고, 로봇은 돈을 벌러](https://newyangs007.github.io/atelier-electro/issue/2026-11-25.html)
 
 ## Optional
 - [RSS](https://newyangs007.github.io/atelier-electro/rss.xml)
