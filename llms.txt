@@ -8,16 +8,17 @@
 - 쿠팡 링크는 쿠팡 파트너스 제휴 링크입니다
 
 ## 최신 호 / Latest issue
-- [2026-12-30 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-30.md): 中 가전 보조금 퇴장, 청소로봇 입장
-- [2026-12-30 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-30.html)
-- [2026-12-30 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-30.md)
+- [2026-12-31 한국어판 (Markdown)](https://newyangs007.github.io/atelier-electro/issue/2026-12-31.md): 모바일 D램 21%↑, 폰값 오른다
+- [2026-12-31 한국어판 (HTML)](https://newyangs007.github.io/atelier-electro/issue/2026-12-31.html)
+- [2026-12-31 English edition (Markdown)](https://newyangs007.github.io/atelier-electro/en/issue/2026-12-31.md)
 - [English homepage](https://newyangs007.github.io/atelier-electro/en/)
 
-## AI가전 MD 셀렉트 (2026-12-30)
+## AI가전 MD 셀렉트 (2026-12-31)
 
-## 오늘의 추천템 (2026-12-30)
+## 오늘의 추천템 (2026-12-31)
 
 ## 지난 호 / Archive
+- [2026-12-31 No.040 모바일 D램 21%↑, 폰값 오른다](https://newyangs007.github.io/atelier-electro/issue/2026-12-31.html)
 - [2026-12-30 No.039 中 가전 보조금 퇴장, 청소로봇 입장](https://newyangs007.github.io/atelier-electro/issue/2026-12-30.html)
 - [2026-12-29 No.038 10억 대 무너지는 스마트폰](https://newyangs007.github.io/atelier-electro/issue/2026-12-29.html)
 - [2026-12-28 No.037 CES 앞둔 휴머노이드 3파전](https://newyangs007.github.io/atelier-electro/issue/2026-12-28.html)
@@ -47,7 +48,6 @@
 - [2026-12-04 No.013 LG, 중저가 TV 中 BOE 외주화 협상](https://newyangs007.github.io/atelier-electro/issue/2026-12-04.html)
 - [2026-12-03 No.012 메모리 한파, 내년도 스마트폰·PC 두 자릿수↓](https://newyangs007.github.io/atelier-electro/issue/2026-12-03.html)
 - [2026-12-02 No.011 11월 수출 역대 최대 · 사이버먼데이 156억 달러](https://newyangs007.github.io/atelier-electro/issue/2026-12-02.html)
-- [2026-12-01 No.010 中, 휴머노이드 수출 허가제 · 미니 LED TV 162%↑](https://newyangs007.github.io/atelier-electro/issue/2026-12-01.html)
 
 ## Optional
 - [RSS](https://newyangs007.github.io/atelier-electro/rss.xml)
